@@ -1,0 +1,17 @@
+export const clients = [
+  { name: "KFC", image: "/images/clients/client-858.png" },
+  { name: "Amul", image: "/images/clients/client-856.png" },
+  { name: "Creamline Jersey", image: "/images/clients/client-854.png" },
+  { name: "Giri", image: "/images/clients/client-857.png" },
+  { name: "Kanchana Paati", image: "/images/clients/client-849.png" },
+  { name: "Muthoot Finance", image: "/images/clients/client-850.png" },
+  { name: "Milky Mist", image: "/images/clients/client-853.png" },
+  { name: "Exeltis", image: "/images/clients/client-851.png" },
+  { name: "Fortune", image: "/images/clients/client-846.png" },
+  { name: "Casio", image: "/images/clients/client-845.png" },
+  { name: "Dr. Fixit", image: "/images/clients/client-847.png" },
+  { name: "Sharon Plywoods", image: "/images/clients/client-848.png" },
+  { name: "GoMechanic", image: "/images/clients/client-843.png" },
+  { name: "SUGAR", image: "/images/clients/client-842.png" },
+  { name: "IIFL Finance", image: "/images/clients/client-859.png" },
+];

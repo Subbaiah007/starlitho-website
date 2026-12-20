@@ -2,7 +2,7 @@
  * Star Litho Digital Printing — Official Product & Service Catalogue
  *
  * Sourced from Star Litho's verified IndiaMART storefront, official company brochure, and client-supplied photography.
- * Note on Pricing: Published base rates vary with dimensions, material grade, mounting, and volume.
+ * Pricing: Enquiry-based only — submit a quote or contact Star Litho for custom pricing.
  */
 
 export const rawProducts = [
@@ -18,7 +18,7 @@ export const rawProducts = [
       "/images/products/3d-acrylic-reverse-led-sign-board.jpg",
       "/images/sets/acrylic-board.jpg"
     ],
-    "price": 950,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "25 sq ft",
     "requiresDimensions": true,
@@ -65,9 +65,9 @@ export const rawProducts = [
     "shortDescription": "12 mm thick rigid acrylic and ACP 3D letter-lit board with IP68 weatherproof UV-printed finish.",
     "fullDescription": "Premium 3D acrylic board combining high-clarity polymethyl methacrylate (PMMA) with an ACP frame and UV-printed graphics. Rated IP68 at 24 V with warm white 3D letter illumination, suited for restaurants, cafes, and modern retail spaces.",
     "images": [
-      "/images/sets/acrylic-board.jpg"
+      "/images/products/acrylic-3d-led-board.jpg"
     ],
-    "price": 950,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "35 sq ft",
     "requiresDimensions": true,
@@ -108,7 +108,7 @@ export const rawProducts = [
       "/images/sets/acp-glow-sign-boards.jpg",
       "/images/brochure/prod-acp-glow-sign.png"
     ],
-    "price": 950,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "25 sq ft",
     "requiresDimensions": true,
@@ -150,7 +150,7 @@ export const rawProducts = [
     "images": [
       "/images/sets/back-light-boards.jpg"
     ],
-    "price": 375,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "35 sq ft",
     "requiresDimensions": true,
@@ -180,15 +180,15 @@ export const rawProducts = [
   {
     "id": "prod-2859345737673",
     "slug": "led-glow-sign-board",
-    "name": "LED Glow Sign Board (Acrylic Base)",
+    "name": "LED Glow Sign Board",
     "categoryId": "glow-backlit-signage",
     "indiamartCategory": "led glow sign boards",
     "shortDescription": "Single-sided backlit acrylic glow sign board with matte digital print and installation service.",
     "fullDescription": "Single-side illuminated glow sign board manufactured with an acrylic sheet face and matte digital printing, supplied with wall-mounting installation for petrol pumps, malls, retail outlets, restaurants, and offices.",
     "images": [
-      "/images/brochure/prod-backlight-board.png"
+      "/images/products/led-glow-sign-board.jpg"
     ],
-    "price": 375,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "50 sq ft",
     "requiresDimensions": true,
@@ -228,7 +228,7 @@ export const rawProducts = [
     "images": [
       "/images/products/backlight-arch-board.jpg"
     ],
-    "price": 185,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "25 sq ft",
     "requiresDimensions": true,
@@ -268,7 +268,7 @@ export const rawProducts = [
     "images": [
       "/images/products/medical-pharmacy-cross.jpg"
     ],
-    "price": 3600,
+    "price": null,
     "priceUnit": "Piece",
     "minOrderQty": "2 Piece",
     "requiresDimensions": false,
@@ -308,7 +308,7 @@ export const rawProducts = [
       "/images/products/aluminium-acp-cladding-service.jpg",
       "/images/brochure/prod-acp-glow-sign.png"
     ],
-    "price": 250,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "100 sq ft",
     "requiresDimensions": true,
@@ -350,7 +350,7 @@ export const rawProducts = [
       "/images/products/corporate-non-lit-board.jpg",
       "/images/brochure/prod-acp-glow-sign.png"
     ],
-    "price": 60,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "50 sq ft",
     "requiresDimensions": true,
@@ -389,7 +389,7 @@ export const rawProducts = [
     "images": [
       "/images/sets/banners.jpg"
     ],
-    "price": 70,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "25 sq ft",
     "requiresDimensions": true,
@@ -428,7 +428,7 @@ export const rawProducts = [
     "images": [
       "/images/products/lollipop-double-side-light-board.jpg"
     ],
-    "price": 7500,
+    "price": null,
     "priceUnit": "Piece",
     "minOrderQty": "10 Piece",
     "requiresDimensions": false,
@@ -470,7 +470,7 @@ export const rawProducts = [
       "/images/products/clip-on-led-board.jpg",
       "/images/sets/clip-on-board.jpg"
     ],
-    "price": 450,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "12 sq ft",
     "requiresDimensions": true,
@@ -510,7 +510,7 @@ export const rawProducts = [
       "/images/sets/vinyl-stickers.jpg",
       "/images/brochure/prod-vinyl-stickers.png"
     ],
-    "price": 60,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "70 sq ft",
     "requiresDimensions": true,
@@ -552,7 +552,7 @@ export const rawProducts = [
       "/images/sets/foam-boards.jpg",
       "/images/sets/vinyl-stickers.jpg"
     ],
-    "price": 70,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "50 sq ft",
     "requiresDimensions": true,
@@ -595,7 +595,7 @@ export const rawProducts = [
       "/images/sets/foam-boards.jpg",
       "/images/sets/vinyl-stickers.jpg"
     ],
-    "price": 80,
+    "price": null,
     "priceUnit": "sq ft",
     "minOrderQty": "Custom",
     "requiresDimensions": true,
@@ -659,83 +659,6 @@ export const rawProducts = [
     "sourceUrl": "",
     "verificationStatus": "verified-brochure",
     "featured": true,
-    "visible": true
-  },
-  {
-    "id": "prod-brochure-banners",
-    "slug": "promotional-flex-banners",
-    "name": "Outdoor & Event Flex Banners",
-    "categoryId": "promotional-offset-gifts",
-    "indiamartCategory": "Banners & Hoardings",
-    "shortDescription": "Weather-resistant wide-format solvent and eco-solvent banners for outdoor hoardings, launches, and retail campaigns.",
-    "fullDescription": "Large-format solvent and eco-solvent printed banners fabricated for outdoor hoardings, retail launch promotions, and event backdrops with optional eyelets, framing, or pole pockets.",
-    "images": [
-      "/images/sets/banners.jpg",
-      "/images/brochure/prod-banners.png"
-    ],
-    "price": null,
-    "priceUnit": "sq ft",
-    "minOrderQty": "Custom",
-    "requiresDimensions": true,
-    "defaultDimensionUnit": "ft",
-    "availableMaterials": [
-      "Frontlit Flex",
-      "Star Flex",
-      "Blackout Media"
-    ],
-    "dimensions": "Custom banner & hoarding sizes",
-    "applications": [
-      "Outdoor Hoardings",
-      "Store Launches",
-      "Retail Campaigns",
-      "Events"
-    ],
-    "specifications": {
-      "Printing Method": "Solvent & Eco-Solvent Digital",
-      "Finishing": "Eyelets / Framing / Welded Edges",
-      "Usage Area": "Outdoor & Indoor"
-    },
-    "sourceUrl": "",
-    "verificationStatus": "verified-brochure",
-    "featured": false,
-    "visible": true
-  },
-  {
-    "id": "prod-brochure-posters",
-    "slug": "commercial-posters-printing",
-    "name": "Commercial Posters (Offset & Digital)",
-    "categoryId": "promotional-offset-gifts",
-    "indiamartCategory": "Offset & Digital Posters",
-    "shortDescription": "High-volume multi-colour offset and short-run digital posters on coated art paper and synthetic media.",
-    "fullDescription": "Sharp, colour-accurate promotional posters produced either on our Sivakasi multi-colour offset press for bulk retail distributions or on digital presses for fast short-run campaigns.",
-    "images": [
-      "/images/brochure/prod-posters.png"
-    ],
-    "price": null,
-    "priceUnit": "Piece",
-    "minOrderQty": "Custom",
-    "requiresDimensions": true,
-    "defaultDimensionUnit": "inches",
-    "availableMaterials": [
-      "130–300 GSM Art Paper",
-      "Matte / Gloss Lamination",
-      "Vinyl Sheet"
-    ],
-    "dimensions": "A3, 18 x 24 in, 20 x 30 in or custom",
-    "applications": [
-      "Retail Campaigns",
-      "Events",
-      "Dealer Networks",
-      "In-Shop Walls"
-    ],
-    "specifications": {
-      "Printing Method": "Multi-Colour Offset / Digital",
-      "Finish Options": "Gloss, Matte, or Spot UV",
-      "Production Plant": "Sivakasi Offset & Chennai Digital"
-    },
-    "sourceUrl": "",
-    "verificationStatus": "verified-brochure",
-    "featured": false,
     "visible": true
   },
   {
@@ -1182,11 +1105,11 @@ export const rawProducts = [
   {
     "id": "prod-acrylic-stud-board",
     "slug": "acrylic-stud-board",
-    "name": "Acrylic Stud Board",
+    "name": "Acrylic Sandwich Board",
     "categoryId": "nameplates-lollipop-display",
     "indiamartCategory": "Acrylic Display Boards",
-    "shortDescription": "Clear wall-mounted acrylic display board fastened with polished stainless steel standoff studs for posters, QR displays, and offices.",
-    "fullDescription": "Sleek acrylic stud board (standoff board) crafted with clear polished acrylic panels secured to the wall using four stainless steel standoff studs. Ideal for clinic notices, QR referral boards, office branding plaques, and swappable promotional inserts.",
+    "shortDescription": "Clear wall-mounted acrylic sandwich display board fastened with polished stainless steel standoff studs for posters, QR displays, and offices.",
+    "fullDescription": "Sleek acrylic sandwich board crafted with clear polished acrylic panels secured to the wall using four stainless steel standoff studs. Ideal for clinic notices, QR referral boards, office branding plaques, and swappable promotional inserts.",
     "images": [
       "/images/products/acrylic-stud-board.jpg"
     ],

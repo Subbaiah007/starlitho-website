@@ -64,7 +64,7 @@ export const industries = [
     recommendedServices: [
       "Acrylic 3D LED Board",
       "Clip-On LED Poster Board",
-      "Acrylic Stud Board",
+      "Acrylic Sandwich Board",
       "Light Board Standee",
     ],
     productSlugs: [
@@ -82,14 +82,14 @@ export const industries = [
       "Backlit and frontlit entrance gate arches, portable flex frames, and high-resolution vinyl exhibition graphics.",
     recommendedServices: [
       "Promotional Roll-Up Standees",
-      "Outdoor & Event Flex Banners",
-      "Commercial Posters (Offset & Digital)",
+      "Promotion Table",
+      "Branding Umbrella",
       "Back Light Gate Arch Board",
     ],
     productSlugs: [
       "promotional-roll-up-standees",
-      "promotional-flex-banners",
-      "commercial-posters-printing",
+      "promotion-table",
+      "branding-umbrella",
       "back-light-gate-arch-board",
     ],
     image: "/images/sets/standees.jpg",

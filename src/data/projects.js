@@ -159,17 +159,6 @@ export const projects = [
     image: "/images/sets/pamphlets.jpg",
   },
   {
-    id: "proj-offset-posters",
-    title: "Commercial Posters & Offset Prints",
-    category: "Promotional Print",
-    description:
-      "Crisp multi-colour posters printed on our Sivakasi offset press and digital presses for retail and event campaigns.",
-    relatedProductSlug: "commercial-posters-printing",
-    relatedService: "Commercial Posters Printing",
-    specsSummary: "Offset & Digital • Coated Art Paper • Custom Sizes",
-    image: "/images/brochure/prod-posters.png",
-  },
-  {
     id: "proj-retail-danglers",
     title: "Die-Cut Retail Danglers & POS Media",
     category: "Promotional Print",
@@ -243,7 +232,7 @@ export const projects = [
     description:
       "Pair of wall-mounted clear acrylic sandwich boards with stainless steel standoff studs showcasing QR and referral campaign graphics.",
     relatedProductSlug: "acrylic-stud-board",
-    relatedService: "Acrylic Stud Board",
+    relatedService: "Acrylic Sandwich Board",
     specsSummary: "Clear Acrylic Panels • SS Standoff Studs • Printed Vinyl Inserts",
     image: "/images/projects/toothsi-acrylic-sandwich-boards.jpg",
   },

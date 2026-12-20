@@ -20,7 +20,6 @@ import {
   getProductBySlug,
   getRelatedProducts,
 } from "@/services/productService";
-import { formatINR } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
@@ -230,25 +229,16 @@ export function ProductDetailClient({ initialProduct }) {
             </p>
           </div>
 
-          {/* Indicative Price */}
+          {/* Enquiry-Based Pricing */}
           <div className="rounded-lg border border-[#e2ddd4] bg-white p-5">
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#6c7482]">
-                  Indicative Reference Rate
+                  Pricing
                 </p>
-                {typeof product.price === "number" ? (
-                  <p className="mt-1 font-heading text-2xl font-extrabold text-[#0f3d66]">
-                    {formatINR(product.price)}{" "}
-                    <span className="text-sm font-medium text-[#4a5260]">
-                      / {product.priceUnit}
-                    </span>
-                  </p>
-                ) : (
-                  <p className="mt-1 font-heading text-xl font-bold text-[#0f3d66]">
-                    Request a Custom Quote
-                  </p>
-                )}
+                <p className="mt-1 font-heading text-xl font-bold text-[#0f3d66]">
+                  Enquire for Custom Quote
+                </p>
               </div>
               <Button variant="outline" size="sm" onClick={handleShare}>
                 <Share2 className="h-3.5 w-3.5" />
@@ -256,7 +246,7 @@ export function ProductDetailClient({ initialProduct }) {
               </Button>
             </div>
             <p className="mt-2 text-xs text-[#6c7482]">
-              Final pricing depends on dimensions, material thickness, LED specifications, and installation site conditions.
+              Share your dimensions, quantity, and preferred material below or contact us via call / WhatsApp for tailored pricing.
             </p>
           </div>
 

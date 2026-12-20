@@ -5,7 +5,7 @@ export const productCategories = [
     shortName: "3D LED & Acrylic",
     description:
       "Illuminated 3D acrylic letters, ACP LED sign boards, reverse-lit logos, and metallic gold/silver lettering for storefronts and reception walls.",
-    image: "/images/sets/acrylic-board.jpg",
+    image: "/images/products/acrylic-3d-led-board.jpg",
   },
   {
     id: "glow-backlit-signage",

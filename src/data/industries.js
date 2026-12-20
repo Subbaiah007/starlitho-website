@@ -16,7 +16,7 @@ export const industries = [
       "lollipop-sign-board",
       "in-shop-branding-advertising-service",
     ],
-    image: "/images/brochure/prod-acp-glow-sign.png",
+    image: "/images/sets/acp-glow-sign-boards.jpg",
   },
   {
     id: "healthcare-pharmacies",
@@ -43,18 +43,18 @@ export const industries = [
     summary:
       "Architectural ACP cladding, laser-cut 3D acrylic brand logos, metallic gold/silver lettering, and modular directional systems.",
     recommendedServices: [
+      "SS 304 Board Printing",
       "Aluminium ACP Cladding Service",
       "ACP 3D Sign Board",
       "Acrylic Gold & Silver 3D Letters",
-      "Name Plate & Direction Sign Board",
     ],
     productSlugs: [
+      "ss304-board-printing",
       "aluminium-acp-cladding-service",
       "acp-3d-sign-board",
       "acrylic-gold-letter",
-      "name-plate-sign-board",
     ],
-    image: "/images/products/acp-cladding-sign.jpg",
+    image: "/images/products/ss304-board-printing.jpg",
   },
   {
     id: "restaurants-cafes",
@@ -92,7 +92,7 @@ export const industries = [
       "commercial-posters-printing",
       "back-light-gate-arch-board",
     ],
-    image: "/images/brochure/prod-standees.png",
+    image: "/images/sets/standees.jpg",
   },
   {
     id: "schools-factories",

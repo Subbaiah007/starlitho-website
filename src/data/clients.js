@@ -14,4 +14,9 @@ export const clients = [
   { name: "GoMechanic", image: "/images/clients/client-843.png" },
   { name: "SUGAR", image: "/images/clients/client-842.png" },
   { name: "IIFL Finance", image: "/images/clients/client-859.png" },
+  { name: "SKP Oil", wordmark: "SKP OIL", sector: "Oil & Lubricants" },
+  { name: "Alkem", wordmark: "ALKEM", sector: "Pharmaceuticals" },
+  { name: "DCB Bank", wordmark: "DCB BANK", sector: "Banking & Finance" },
+  { name: "Bella Vita", wordmark: "BELLA VITA", sector: "Fragrance & Lifestyle" },
+  { name: "Ampere EV", wordmark: "AMPERE EV", sector: "Electric Mobility" },
 ];

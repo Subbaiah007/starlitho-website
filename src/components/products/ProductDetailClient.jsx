@@ -371,7 +371,15 @@ export function ProductDetailClient({ initialProduct }) {
                 <a href={businessConfig.contact.primaryPhone.href}>
                   <Button variant="ghost" size="sm">
                     <Phone className="h-3.5 w-3.5" />
-                    Call {businessConfig.contact.primaryPhone.display}
+                    {businessConfig.contact.primaryPhone.display}
+                  </Button>
+                </a>
+              )}
+              {businessConfig.contact.secondaryPhone.verified && (
+                <a href={businessConfig.contact.secondaryPhone.href}>
+                  <Button variant="ghost" size="sm">
+                    <Phone className="h-3.5 w-3.5" />
+                    {businessConfig.contact.secondaryPhone.display}
                   </Button>
                 </a>
               )}

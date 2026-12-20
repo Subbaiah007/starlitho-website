@@ -26,7 +26,15 @@ import { Reveal } from "@/components/home/HomeMotion";
 import { WhatsAppPreviewButton } from "@/components/contact/WhatsAppPreviewModal";
 
 export default function HomePage() {
-  const featuredProducts = getFeaturedProducts().slice(0, 6);
+  const allFeatured = getFeaturedProducts();
+  const ss304 = allFeatured.find((p) => p.slug === "ss304-board-printing");
+  const featuredProducts = ss304
+    ? [
+        ...allFeatured.filter((p) => p.slug !== "ss304-board-printing").slice(0, 1),
+        ss304,
+        ...allFeatured.filter((p) => p.slug !== "ss304-board-printing").slice(1),
+      ].slice(0, 6)
+    : allFeatured.slice(0, 6);
   const recentWorks = projects.slice(0, 6);
 
   const siteBaseUrl =
@@ -38,8 +46,26 @@ export default function HomePage() {
     name: businessConfig.officialName,
     url: siteBaseUrl,
     logo: `${siteBaseUrl}${businessConfig.branding.crestImage}`,
-    image: `${siteBaseUrl}/images/studio/hero-printing-studio.jpg`,
+    image: `${siteBaseUrl}/images/studio/hero-branded-logo.jpg`,
     telephone: businessConfig.contact.primaryPhone.e164,
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: businessConfig.contact.primaryPhone.e164,
+        contactType: "customer service",
+        areaServed: "IN",
+      },
+      ...(businessConfig.contact.secondaryPhone.verified
+        ? [
+            {
+              "@type": "ContactPoint",
+              telephone: businessConfig.contact.secondaryPhone.e164,
+              contactType: "sales",
+              areaServed: "IN",
+            },
+          ]
+        : []),
+    ],
     email: businessConfig.contact.email.address,
     foundingDate: String(businessConfig.establishedYear),
     areaServed: businessConfig.serviceRegions,
@@ -183,27 +209,38 @@ export default function HomePage() {
                 <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
                   Direct Desk
                 </p>
-                <a
-                  href={businessConfig.contact.primaryPhone.href}
-                  className="mt-1 inline-flex items-center gap-1.5 font-heading text-base font-bold text-[#e5bf65] hover:text-amber-200"
-                >
-                  <Phone className="h-4 w-4" />
-                  {businessConfig.contact.primaryPhone.display}
-                </a>
+                <div className="mt-1 flex flex-col gap-0.5">
+                  <a
+                    href={businessConfig.contact.primaryPhone.href}
+                    className="inline-flex items-center gap-1.5 font-heading text-sm font-bold text-[#e5bf65] hover:text-amber-200 xl:text-base"
+                  >
+                    <Phone className="h-3.5 w-3.5 shrink-0" />
+                    {businessConfig.contact.primaryPhone.display}
+                  </a>
+                  {businessConfig.contact.secondaryPhone.verified && (
+                    <a
+                      href={businessConfig.contact.secondaryPhone.href}
+                      className="inline-flex items-center gap-1.5 font-heading text-sm font-bold text-[#e5bf65] hover:text-amber-200 xl:text-base"
+                    >
+                      <Phone className="h-3.5 w-3.5 shrink-0" />
+                      {businessConfig.contact.secondaryPhone.display}
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative overflow-hidden rounded-lg border border-[#c6922c]/40 bg-[#14171d] shadow-2xl">
+            <div className="relative overflow-hidden rounded-lg border border-[#c6922c]/45 bg-[#0b0d12] shadow-2xl">
               <img
-                src="/images/studio/hero-printing-studio.jpg"
-                alt="Star Litho illuminated 3D acrylic signage and commercial printing workshop"
-                className="aspect-[16/10] w-full object-cover"
+                src="/images/studio/hero-branded-logo.jpg"
+                alt="Star Litho Digital Printing official crest logo and brand showcase — Digital, Offset, 3D LED Signage & SS 304 Board Printing"
+                className="aspect-[16/9] w-full object-cover"
               />
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#c6922c]/30 bg-[#0a0c0f] px-4 py-3 text-xs text-slate-300">
                 <span className="font-medium text-[#e5bf65]">
-                  Digital, Solvent, Eco-Solvent &amp; Offset Printing
+                  Digital, Solvent, Eco-Solvent, Offset &amp; SS 304 Printing
                 </span>
                 <span className="font-mono text-[11px] text-slate-300">
                   GST: {businessConfig.gstNumber}
@@ -438,12 +475,25 @@ export default function HomePage() {
                 key={client.name}
                 className="flex h-24 items-center justify-center rounded-lg border border-[#e4ddd0] bg-white p-4 shadow-2xs"
               >
-                <img
-                  src={client.image}
-                  alt={client.name}
-                  loading="lazy"
-                  className="max-h-14 w-auto object-contain"
-                />
+                {client.image ? (
+                  <img
+                    src={client.image}
+                    alt={client.name}
+                    loading="lazy"
+                    className="max-h-14 w-auto object-contain"
+                  />
+                ) : (
+                  <div className="text-center leading-tight">
+                    <p className="font-heading text-base font-extrabold tracking-[0.04em] text-[#111318] sm:text-lg">
+                      {client.wordmark || client.name}
+                    </p>
+                    {client.sector && (
+                      <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#a8791e]">
+                        {client.sector}
+                      </p>
+                    )}
+                  </div>
+                )}
               </div>
             ))}
           </div>
@@ -817,6 +867,18 @@ export default function HomePage() {
                 Call {businessConfig.contact.primaryPhone.display}
               </Button>
             </a>
+            {businessConfig.contact.secondaryPhone.verified && (
+              <a href={businessConfig.contact.secondaryPhone.href}>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="border-slate-600 bg-[#171a21] text-white hover:bg-[#232732] hover:text-white"
+                >
+                  <Phone className="h-4 w-4 text-[#e5bf65]" />
+                  Call {businessConfig.contact.secondaryPhone.display}
+                </Button>
+              </a>
+            )}
             <WhatsAppPreviewButton
               label={`WhatsApp ${businessConfig.contact.whatsapp.display}`}
               variant="ghost"

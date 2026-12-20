@@ -9,12 +9,18 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
+const BULK_PRODUCTS = [
+  { id: "prod-non-lit-board", name: "Non-Lit Board" },
+  { id: "prod-3mm-sun-board-vinyl", name: "3mm Sun Board with Vinyl Stickers" },
+];
+
 export function BulkOrderFormClient() {
   const [companyName, setCompanyName] = useState("");
   const [contactPerson, setContactPerson] = useState("");
   const [contactNumber, setContactNumber] = useState("");
   const [city, setCity] = useState("Chennai");
   const [selectedCategories, setSelectedCategories] = useState([]);
+  const [selectedProducts, setSelectedProducts] = useState([]);
   const [estimatedQuantity, setEstimatedQuantity] = useState("");
   const [targetDate, setTargetDate] = useState("");
   const [requirements, setRequirements] = useState("");
@@ -25,6 +31,12 @@ export function BulkOrderFormClient() {
   const toggleCategory = (name) => {
     setSelectedCategories((prev) =>
       prev.includes(name) ? prev.filter((c) => c !== name) : [...prev, name]
+    );
+  };
+
+  const toggleBulkProduct = (name) => {
+    setSelectedProducts((prev) =>
+      prev.includes(name) ? prev.filter((p) => p !== name) : [...prev, name]
     );
   };
 
@@ -41,12 +53,33 @@ export function BulkOrderFormClient() {
       setError("Please enter a valid 10-digit contact number.");
       return;
     }
-    if (selectedCategories.length === 0) {
-      setError("Please select at least one signage or printing category.");
+    if (selectedCategories.length === 0 && selectedProducts.length === 0) {
+      setError("Please select at least one signage category or bulk product.");
       return;
     }
 
     setIsSubmitting(true);
+    const bulkItems = [
+      ...selectedProducts.map((prodName, idx) => ({
+        productId: `bulk-prod-${idx}`,
+        productName: prodName,
+        quantity: 1,
+        unit: "bulk project",
+        dimensions: estimatedQuantity || "Bulk / Multi-site",
+        material: "As per product specification",
+        notes: requirements,
+      })),
+      ...selectedCategories.map((cat, idx) => ({
+        productId: `bulk-cat-${idx}`,
+        productName: cat,
+        quantity: 1,
+        unit: "bulk project",
+        dimensions: estimatedQuantity || "Bulk / Multi-site",
+        material: "As per corporate specification",
+        notes: requirements,
+      })),
+    ];
+
     const result = await submitEnquiry({
       customerName: contactPerson,
       companyName,
@@ -57,15 +90,7 @@ export function BulkOrderFormClient() {
       source: "Corporate Bulk Order Form",
       artworkStatus: "Need Design Assistance",
       targetDate,
-      items: selectedCategories.map((cat, idx) => ({
-        productId: `bulk-cat-${idx}`,
-        productName: cat,
-        quantity: 1,
-        unit: "bulk project",
-        dimensions: estimatedQuantity || "Bulk / Multi-site",
-        material: "As per corporate specification",
-        notes: requirements,
-      })),
+      items: bulkItems,
       additionalNotes: `Estimated Quantities: ${
         estimatedQuantity || "To be discussed"
       }. ${requirements}`.trim(),
@@ -181,9 +206,12 @@ export function BulkOrderFormClient() {
       </div>
 
       <div>
-        <label className="mb-2 block text-xs font-semibold text-[#141923]">
+        <label className="mb-1 block text-xs font-semibold text-[#141923]">
           Required Printing / Signage Categories <span className="text-rose-600">*</span>
         </label>
+        <p className="mb-2 text-[11px] text-[#696e79]">
+          Select at least one category or bulk board product below.
+        </p>
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
           {productCategories.map((cat) => {
             const active = selectedCategories.includes(cat.name);
@@ -203,6 +231,35 @@ export function BulkOrderFormClient() {
                   className="h-4 w-4 accent-[#0f3d66]"
                 />
                 <span>{cat.name}</span>
+              </label>
+            );
+          })}
+        </div>
+      </div>
+
+      <div>
+        <label className="mb-2 block text-xs font-semibold text-[#141923]">
+          Popular Bulk Board Products
+        </label>
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {BULK_PRODUCTS.map((item) => {
+            const active = selectedProducts.includes(item.name);
+            return (
+              <label
+                key={item.id}
+                className={`flex cursor-pointer items-center gap-2.5 rounded-md border px-3 py-2.5 text-xs font-semibold ${
+                  active
+                    ? "border-[#0f3d66] bg-[#0f3d66]/5 text-[#0f3d66]"
+                    : "border-[#e2ddd4] bg-[#faf8f4] text-[#4a5260]"
+                }`}
+              >
+                <input
+                  type="checkbox"
+                  checked={active}
+                  onChange={() => toggleBulkProduct(item.name)}
+                  className="h-4 w-4 accent-[#0f3d66]"
+                />
+                <span>{item.name}</span>
               </label>
             );
           })}

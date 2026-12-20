@@ -71,14 +71,27 @@ export function SiteFooter() {
                 <span>{businessConfig.address.full}</span>
               </div>
               {businessConfig.contact.primaryPhone.verified && (
-                <div className="flex items-center gap-2.5">
-                  <Phone className="h-4 w-4 shrink-0 text-[#c6922c]" />
-                  <a
-                    href={businessConfig.contact.primaryPhone.href}
-                    className="font-semibold text-white hover:text-[#e5bf65]"
-                  >
-                    {businessConfig.contact.primaryPhone.display}
-                  </a>
+                <div className="flex items-start gap-2.5">
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#c6922c]" />
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                    <a
+                      href={businessConfig.contact.primaryPhone.href}
+                      className="font-semibold text-white hover:text-[#e5bf65]"
+                    >
+                      {businessConfig.contact.primaryPhone.display}
+                    </a>
+                    {businessConfig.contact.secondaryPhone.verified && (
+                      <>
+                        <span className="text-slate-500">/</span>
+                        <a
+                          href={businessConfig.contact.secondaryPhone.href}
+                          className="font-semibold text-white hover:text-[#e5bf65]"
+                        >
+                          {businessConfig.contact.secondaryPhone.display}
+                        </a>
+                      </>
+                    )}
+                  </div>
                 </div>
               )}
               {businessConfig.contact.whatsapp.verified && (

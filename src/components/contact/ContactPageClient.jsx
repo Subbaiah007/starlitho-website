@@ -190,16 +190,33 @@ export function ContactPageClient() {
                   <p className="text-xs font-bold uppercase tracking-wider text-[#6c7482]">
                     Telephone
                   </p>
-                  <div className="mt-1 flex flex-wrap items-center gap-3">
-                    <a
-                      href={businessConfig.contact.primaryPhone.href}
-                      className="font-heading text-lg font-extrabold text-[#0f3d66] hover:underline"
-                    >
-                      {businessConfig.contact.primaryPhone.display}
-                    </a>
-                    <a href={businessConfig.contact.primaryPhone.href}>
-                      <Button size="sm">Call Now</Button>
-                    </a>
+                  <div className="mt-1 space-y-2">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <a
+                        href={businessConfig.contact.primaryPhone.href}
+                        className="font-heading text-lg font-extrabold text-[#0f3d66] hover:underline"
+                      >
+                        {businessConfig.contact.primaryPhone.display}
+                      </a>
+                      <a href={businessConfig.contact.primaryPhone.href}>
+                        <Button size="sm">Call Primary</Button>
+                      </a>
+                    </div>
+                    {businessConfig.contact.secondaryPhone.verified && (
+                      <div className="flex flex-wrap items-center gap-3">
+                        <a
+                          href={businessConfig.contact.secondaryPhone.href}
+                          className="font-heading text-lg font-extrabold text-[#0f3d66] hover:underline"
+                        >
+                          {businessConfig.contact.secondaryPhone.display}
+                        </a>
+                        <a href={businessConfig.contact.secondaryPhone.href}>
+                          <Button variant="outline" size="sm">
+                            Call Alternate
+                          </Button>
+                        </a>
+                      </div>
+                    )}
                   </div>
                   <div className="mt-3 flex flex-wrap items-center gap-2">
                     <WhatsAppPreviewButton

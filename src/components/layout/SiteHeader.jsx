@@ -37,13 +37,26 @@ export function SiteHeader() {
                 <span>{businessConfig.address.compact}</span>
               </span>
               {businessConfig.contact.primaryPhone.verified && (
-                <a
-                  href={businessConfig.contact.primaryPhone.href}
-                  className="inline-flex items-center gap-1.5 font-medium text-white hover:text-[#e5bf65]"
-                >
+                <div className="inline-flex flex-wrap items-center gap-1.5">
                   <Phone className="h-3.5 w-3.5 text-[#c6922c]" />
-                  <span>{businessConfig.contact.primaryPhone.display}</span>
-                </a>
+                  <a
+                    href={businessConfig.contact.primaryPhone.href}
+                    className="font-medium text-white hover:text-[#e5bf65]"
+                  >
+                    {businessConfig.contact.primaryPhone.display}
+                  </a>
+                  {businessConfig.contact.secondaryPhone.verified && (
+                    <>
+                      <span className="text-slate-500">/</span>
+                      <a
+                        href={businessConfig.contact.secondaryPhone.href}
+                        className="font-medium text-white hover:text-[#e5bf65]"
+                      >
+                        {businessConfig.contact.secondaryPhone.display}
+                      </a>
+                    </>
+                  )}
+                </div>
               )}
               {businessConfig.contact.email.verified && (
                 <a

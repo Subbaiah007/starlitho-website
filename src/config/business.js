@@ -102,9 +102,11 @@ export const businessConfig = {
       source: "IndiaMART Public Metadata",
     },
     secondaryPhone: {
-      verified: false,
-      display: null,
-      href: null,
+      verified: true,
+      display: "+91 70927 27150",
+      e164: "+917092727150",
+      href: "tel:+917092727150",
+      source: "Client provided",
     },
     whatsapp: {
       verified: true,

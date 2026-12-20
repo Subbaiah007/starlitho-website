@@ -187,13 +187,24 @@ export default function AboutPage() {
               <Phone className="h-4 w-4" />
               Phone, WhatsApp &amp; Email
             </dt>
-            <dd className="mt-2 text-sm font-semibold text-[#111318]">
+            <dd className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-sm font-semibold text-[#111318]">
               <a
                 href={businessConfig.contact.primaryPhone.href}
                 className="text-[#111318] hover:underline"
               >
                 {businessConfig.contact.primaryPhone.display}
               </a>
+              {businessConfig.contact.secondaryPhone.verified && (
+                <>
+                  <span className="text-[#8a8f98]">/</span>
+                  <a
+                    href={businessConfig.contact.secondaryPhone.href}
+                    className="text-[#111318] hover:underline"
+                  >
+                    {businessConfig.contact.secondaryPhone.display}
+                  </a>
+                </>
+              )}
             </dd>
             <dd className="mt-1 text-xs font-medium text-emerald-800">
               WhatsApp:{" "}
@@ -254,12 +265,25 @@ export default function AboutPage() {
               key={client.name}
               className="flex h-24 items-center justify-center rounded-lg border border-[#e4ddd0] bg-white p-4"
             >
-              <img
-                src={client.image}
-                alt={client.name}
-                loading="lazy"
-                className="max-h-14 w-auto object-contain"
-              />
+              {client.image ? (
+                <img
+                  src={client.image}
+                  alt={client.name}
+                  loading="lazy"
+                  className="max-h-14 w-auto object-contain"
+                />
+              ) : (
+                <div className="text-center leading-tight">
+                  <p className="font-heading text-base font-extrabold tracking-[0.04em] text-[#111318] sm:text-lg">
+                    {client.wordmark || client.name}
+                  </p>
+                  {client.sector && (
+                    <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#a8791e]">
+                      {client.sector}
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
           ))}
         </div>

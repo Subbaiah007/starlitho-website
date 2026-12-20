@@ -5,7 +5,7 @@ export const productCategories = [
     shortName: "3D LED & Acrylic",
     description:
       "Illuminated 3D acrylic letters, ACP LED sign boards, reverse-lit logos, and metallic gold/silver lettering for storefronts and reception walls.",
-    image: "/images/brochure/prod-acp-glow-sign.png",
+    image: "/images/sets/acrylic-board.jpg",
   },
   {
     id: "glow-backlit-signage",
@@ -13,7 +13,7 @@ export const productCategories = [
     shortName: "Glow & Backlit",
     description:
       "High-visibility backlit flex glow sign boards, ATM & shopfront light boxes, gate arch boards, and medical/pharmacy illuminated displays.",
-    image: "/images/brochure/prod-backlight-board.png",
+    image: "/images/sets/back-light-boards.jpg",
   },
   {
     id: "acp-cladding-exterior",
@@ -21,31 +21,31 @@ export const productCategories = [
     shortName: "ACP & Banners",
     description:
       "On-site Aluminium Composite Panel (ACP) facade cladding, outdoor banners, frontlit arch boards, and corporate shop fascias.",
-    image: "/images/brochure/prod-banners.png",
+    image: "/images/sets/acp-glow-sign-boards.jpg",
   },
   {
     id: "nameplates-lollipop-display",
-    name: "Name Plates, Lollipop & Display Boards",
-    shortName: "Name Plates & Displays",
+    name: "Name Plates, SS 304 & Display Boards",
+    shortName: "SS 304 & Displays",
     description:
-      "Double-sided lollipop pole signs, industrial & office nameplates, acrylic sandwich boards, and clip-on LED poster frames.",
-    image: "/images/products/lollipop-flange-sign.jpg",
+      "SS 304 stainless steel board printing, double-sided lollipop pole signs, industrial & office nameplates, acrylic sandwich boards, and clip-on LED poster frames.",
+    image: "/images/products/ss304-board-printing.jpg",
   },
   {
     id: "vinyl-inshop-branding",
     name: "Vinyl Stickers & In-Shop Branding",
     shortName: "Vinyl & In-Shop",
     description:
-      "Eco-solvent and UV vinyl sticker printing, one-way vision films, foam boards, wall graphics, and turnkey in-shop retail branding.",
-    image: "/images/brochure/prod-vinyl-stickers.png",
+      "Eco-solvent and UV vinyl sticker printing, one-way vision films, foam boards, sunpack boards, wall graphics, and turnkey in-shop retail branding.",
+    image: "/images/sets/vinyl-stickers.jpg",
   },
   {
     id: "promotional-offset-gifts",
-    name: "Standees, Posters, Danglers & Corporate Gifts",
+    name: "Standees, Posters, Cards & Corporate Gifts",
     shortName: "Standees, Offset & Gifts",
     description:
-      "Roll-up standees, offset-printed posters, custom die-cut danglers, promotional banners, and branded corporate gift kits.",
-    image: "/images/brochure/prod-standees.png",
+      "Roll-up standees, banners, visiting cards, pamphlets, offset posters, custom die-cut danglers, and branded corporate gift kits.",
+    image: "/images/sets/standees.jpg",
   },
 ];
 
@@ -57,34 +57,34 @@ export const businessRequirements = [
     description:
       "Attract walk-in footfall day and night with ACP glow sign boards, 3D acrylic shop fascias, backlit boards, and double-sided lollipop signs.",
     categoryFilter: "3d-led-acrylic-signage",
-    image: "/images/brochure/prod-acp-glow-sign.png",
+    image: "/images/sets/acp-glow-sign-boards.jpg",
   },
   {
     id: "brand-my-office",
     title: "Brand My Office",
-    subtitle: "Reception logos, directional signage & corporate gifts",
+    subtitle: "SS 304 boards, reception logos & corporate gifts",
     description:
-      "Build a cohesive corporate space with 3D acrylic gold/silver lettering, modular ACP glow signs, nameplates, and branded corporate gift kits.",
+      "Build a cohesive corporate space with SS 304 stainless steel boards, 3D acrylic gold/silver lettering, modular ACP glow signs, and branded corporate gift kits.",
     categoryFilter: "nameplates-lollipop-display",
-    image: "/images/products/acrylic-gold-letters.jpg",
+    image: "/images/products/ss304-board-printing.jpg",
   },
   {
     id: "promote-my-event",
     title: "Promote My Event",
-    subtitle: "Roll-up standees, banners, gate arches & posters",
+    subtitle: "Roll-up standees, banners, pamphlets & gate arches",
     description:
-      "Stand out at exhibitions, store launches, and trade events with roll-up standees, outdoor banners, offset posters, and illuminated gate arches.",
+      "Stand out at exhibitions, store launches, and trade events with roll-up standees, outdoor banners, pamphlets, offset posters, and illuminated gate arches.",
     categoryFilter: "promotional-offset-gifts",
-    image: "/images/brochure/prod-standees.png",
+    image: "/images/sets/standees.jpg",
   },
   {
     id: "advertise-my-business",
     title: "Advertise My Business",
-    subtitle: "Vinyl stickers, posters, danglers & outdoor flex",
+    subtitle: "Vinyl stickers, one-way vision, sunpack & foam boards",
     description:
-      "Reach local commuters and retail shoppers with eco-solvent vinyl prints, retail danglers, posters, one-way vision films, and weather-resistant banners.",
+      "Reach local commuters and retail shoppers with eco-solvent vinyl prints, one-way vision glass film, foam boards, sunpack boards, and weather-resistant banners.",
     categoryFilter: "vinyl-inshop-branding",
-    image: "/images/brochure/prod-vinyl-stickers.png",
+    image: "/images/sets/oneway-vision.jpg",
   },
   {
     id: "clinic-hospital-signage",

@@ -33,6 +33,6 @@ export const faqs = [
     id: "faq-contact",
     question: "How can I contact Star Litho Digital Printing directly?",
     answer:
-      "Call or WhatsApp +91 98848 81191, email starlithochennai@gmail.com, or visit our Chennai facility at No.21/62, Alapakkam Main Road, Danalakshmi Nagar Main Road, Maduravoyal, Chennai - 600 095 (Mon–Fri 10:00 AM – 8:00 PM, Sat 10:00 AM – 3:00 PM).",
+      "Call +91 98848 81191 or +91 70927 27150, WhatsApp +91 98848 81191, email starlithochennai@gmail.com, or visit our Chennai facility at No.21/62, Alapakkam Main Road, Danalakshmi Nagar Main Road, Maduravoyal, Chennai - 600 095 (Mon–Fri 10:00 AM – 8:00 PM, Sat 10:00 AM – 3:00 PM).",
   },
 ];

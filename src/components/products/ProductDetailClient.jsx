@@ -34,7 +34,7 @@ export function ProductDetailClient({ initialProduct }) {
 
   const [product, setProduct] = useState(initialProduct);
   const [activeImage, setActiveImage] = useState(
-    initialProduct.images?.[0] || "/images/products/led-3d-acrylic-sign.jpg"
+    initialProduct.images?.[0] || "/images/products/3d-acrylic-reverse-led-sign-board.jpg"
   );
   const [zoomOpen, setZoomOpen] = useState(false);
   const [sharedCopied, setSharedCopied] = useState(false);

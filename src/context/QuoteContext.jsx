@@ -58,7 +58,7 @@ export function QuoteProvider({ children }) {
           slug: product.slug,
           productName: product.name,
           categoryId: product.categoryId,
-          image: product.images?.[0] || "/images/products/led-3d-acrylic-sign.jpg",
+          image: product.images?.[0] || "/images/products/3d-acrylic-reverse-led-sign-board.jpg",
           quantity: Math.max(1, Number(custom.quantity || 1)),
           unit: custom.unit || product.defaultDimensionUnit || (product.requiresDimensions ? "ft" : "pieces"),
           requiresDimensions: Boolean(product.requiresDimensions),

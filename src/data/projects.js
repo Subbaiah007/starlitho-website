@@ -35,7 +35,7 @@ export const projects = [
     relatedProductSlug: "ss304-board-printing",
     relatedService: "SS 304 Board Printing",
     specsSummary: "SS 304 Grade • Brushed / Mirror • UV Print / Etched",
-    image: "/images/products/ss304-board-printing.jpg",
+    image: "/images/products/ss304-etching-board.jpg",
   },
   {
     id: "proj-backlight-arudras",
@@ -43,8 +43,8 @@ export const projects = [
     category: "Back Light & Flex",
     description:
       "High-contrast backlit illuminated board engineered for round-the-clock outdoor visibility.",
-    relatedProductSlug: "backlit-flex-sign-board",
-    relatedService: "Backlit Flex Sign Board",
+    relatedProductSlug: "glow-sign-boards",
+    relatedService: "Glow Sign Boards (MS Frame LED)",
     specsSummary: "Backlit Diffusion • MS Frame • 24x7 Illumination",
     image: "/images/sets/back-light-boards.jpg",
   },
@@ -242,8 +242,8 @@ export const projects = [
     category: "ACP & Glow Signs",
     description:
       "Pair of wall-mounted clear acrylic sandwich boards with stainless steel standoff studs showcasing QR and referral campaign graphics.",
-    relatedProductSlug: "acrylic-sandwich-board",
-    relatedService: "Acrylic Sandwich Board",
+    relatedProductSlug: "acrylic-stud-board",
+    relatedService: "Acrylic Stud Board",
     specsSummary: "Clear Acrylic Panels • SS Standoff Studs • Printed Vinyl Inserts",
     image: "/images/projects/toothsi-acrylic-sandwich-boards.jpg",
   },
@@ -253,8 +253,8 @@ export const projects = [
     category: "Back Light & Flex",
     description:
       "Full-colour illuminated backlit flex storefront board designed for bright night-time visibility at a fresh produce market.",
-    relatedProductSlug: "backlit-flex-sign-board",
-    relatedService: "Backlit Flex Sign Board",
+    relatedProductSlug: "glow-sign-boards",
+    relatedService: "Glow Sign Boards (MS Frame LED)",
     specsSummary: "Backlit Star Flex • Internal LED • Night-Time Fascia",
     image: "/images/projects/seetha-pazhamuthircholai-backlit-board.jpg",
   },
@@ -264,8 +264,8 @@ export const projects = [
     category: "Back Light & Flex",
     description:
       "High-visibility night-illuminated projecting backlit box sign fabricated for T.I.M.E. Kids Pre-School, Valasaravakkam.",
-    relatedProductSlug: "backlit-flex-sign-board",
-    relatedService: "Backlit Flex Sign Board",
+    relatedProductSlug: "glow-sign-boards",
+    relatedService: "Glow Sign Boards (MS Frame LED)",
     specsSummary: "Backlit Light Box • 24x7 Illumination • Projecting Mount",
     image: "/images/projects/time-kids-backlit-box-board.jpg",
   },
@@ -352,8 +352,8 @@ export const projects = [
     category: "Promotional Print",
     description:
       "Printed dealer storefront entrance gate arch showcasing Atomberg water purifier and mixer grinder festive promotions.",
-    relatedProductSlug: "frontlit-arch-board",
-    relatedService: "Frontlit Arch Board",
+    relatedProductSlug: "non-lit-arch",
+    relatedService: "Non-Lit Arch",
     specsSummary: "Entrance Gate Arch • Festive Campaign • Dealer Branding",
     image: "/images/projects/atomberg-swathi-vesselss-gate-arch.jpg",
   },

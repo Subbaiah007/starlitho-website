@@ -29,7 +29,7 @@ export const productCategories = [
     shortName: "SS 304 & Displays",
     description:
       "SS 304 stainless steel board printing, double-sided lollipop pole signs, industrial & office nameplates, acrylic sandwich boards, and clip-on LED poster frames.",
-    image: "/images/products/ss304-board-printing.jpg",
+    image: "/images/products/ss304-etching-board.jpg",
   },
   {
     id: "vinyl-inshop-branding",
@@ -66,7 +66,7 @@ export const businessRequirements = [
     description:
       "Build a cohesive corporate space with SS 304 stainless steel boards, 3D acrylic gold/silver lettering, modular ACP glow signs, and branded corporate gift kits.",
     categoryFilter: "nameplates-lollipop-display",
-    image: "/images/products/ss304-board-printing.jpg",
+    image: "/images/products/ss304-etching-board.jpg",
   },
   {
     id: "promote-my-event",
@@ -102,6 +102,6 @@ export const businessRequirements = [
     description:
       "Standardised storefront cladding, corporate shop boards, and high-volume offset & digital printing executed across Tamil Nadu, Karnataka & Hyderabad.",
     categoryFilter: "acp-cladding-exterior",
-    image: "/images/products/acp-cladding-sign.jpg",
+    image: "/images/products/aluminium-acp-cladding-service.jpg",
   },
 ];

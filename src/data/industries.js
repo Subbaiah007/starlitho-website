@@ -5,7 +5,7 @@ export const industries = [
     summary:
       "High-contrast storefront fascia boards, projecting lollipop signs, and full interior wall branding designed to draw walk-in footfall.",
     recommendedServices: [
-      "3D Acrylic LED Sign Board",
+      "3D Acrylic Reverse LED Sign Board",
       "Backlit Flex Sign Board",
       "Lollipop Sign Board (Double-Sided)",
       "In-Shop Branding Advertising Service",
@@ -35,7 +35,7 @@ export const industries = [
       "acrylic-led-sign-board",
       "name-plate-sign-board",
     ],
-    image: "/images/products/medical-pharmacy-sign.jpg",
+    image: "/images/products/medical-pharmacy-cross.jpg",
   },
   {
     id: "corporate-offices",

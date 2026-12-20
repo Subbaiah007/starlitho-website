@@ -1,26 +1,24 @@
 "use client";
 
-import { useState } from "react";
-import { CheckCircle2, Mail } from "lucide-react";
+import { useMemo, useState } from "react";
+import { CheckCircle2, Mail, Search } from "lucide-react";
 import { businessConfig } from "@/config/business";
 import { productCategories } from "@/data/categories";
+import { getAllProducts } from "@/services/productService";
 import { submitEnquiry } from "@/services/enquiryService";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
-const BULK_PRODUCTS = [
-  { id: "prod-non-lit-board", name: "Non-Lit Board" },
-  { id: "prod-3mm-sun-board-vinyl", name: "3mm Sun Board with Vinyl Stickers" },
-];
-
 export function BulkOrderFormClient() {
+  const allProducts = useMemo(() => getAllProducts(), []);
   const [companyName, setCompanyName] = useState("");
   const [contactPerson, setContactPerson] = useState("");
   const [contactNumber, setContactNumber] = useState("");
   const [city, setCity] = useState("Chennai");
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [selectedProducts, setSelectedProducts] = useState([]);
+  const [productSearch, setProductSearch] = useState("");
   const [estimatedQuantity, setEstimatedQuantity] = useState("");
   const [targetDate, setTargetDate] = useState("");
   const [requirements, setRequirements] = useState("");
@@ -39,6 +37,16 @@ export function BulkOrderFormClient() {
       prev.includes(name) ? prev.filter((p) => p !== name) : [...prev, name]
     );
   };
+
+  const filteredProducts = useMemo(() => {
+    const q = productSearch.trim().toLowerCase();
+    if (!q) return allProducts;
+    return allProducts.filter(
+      (p) =>
+        p.name.toLowerCase().includes(q) ||
+        (p.indiamartCategory || "").toLowerCase().includes(q)
+    );
+  }, [allProducts, productSearch]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -238,31 +246,54 @@ export function BulkOrderFormClient() {
       </div>
 
       <div>
-        <label className="mb-2 block text-xs font-semibold text-[#141923]">
-          Popular Bulk Board Products
-        </label>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {BULK_PRODUCTS.map((item) => {
-            const active = selectedProducts.includes(item.name);
-            return (
-              <label
-                key={item.id}
-                className={`flex cursor-pointer items-center gap-2.5 rounded-md border px-3 py-2.5 text-xs font-semibold ${
-                  active
-                    ? "border-[#0f3d66] bg-[#0f3d66]/5 text-[#0f3d66]"
-                    : "border-[#e2ddd4] bg-[#faf8f4] text-[#4a5260]"
-                }`}
-              >
-                <input
-                  type="checkbox"
-                  checked={active}
-                  onChange={() => toggleBulkProduct(item.name)}
-                  className="h-4 w-4 accent-[#0f3d66]"
-                />
-                <span>{item.name}</span>
-              </label>
-            );
-          })}
+        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+          <label className="block text-xs font-semibold text-[#141923]">
+            Specific Products ({allProducts.length} available)
+          </label>
+          {selectedProducts.length > 0 && (
+            <span className="text-[11px] font-semibold text-[#0f3d66]">
+              {selectedProducts.length} selected
+            </span>
+          )}
+        </div>
+        <div className="relative mb-2">
+          <Search className="pointer-events-none absolute top-1/2 left-3 h-3.5 w-3.5 -translate-y-1/2 text-[#696e79]" />
+          <Input
+            value={productSearch}
+            onChange={(e) => setProductSearch(e.target.value)}
+            placeholder="Search products (e.g., SS 304, ACP Routing, Backlight Fabric, Non-Lit...)"
+            className="h-9 pl-8 text-xs"
+          />
+        </div>
+        <div className="max-h-56 overflow-y-auto rounded-md border border-[#e2ddd4] bg-[#faf8f4] p-2">
+          <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+            {filteredProducts.map((item) => {
+              const active = selectedProducts.includes(item.name);
+              return (
+                <label
+                  key={item.id}
+                  className={`flex cursor-pointer items-center gap-2 rounded-md border px-2.5 py-2 text-xs font-medium ${
+                    active
+                      ? "border-[#0f3d66] bg-[#0f3d66]/10 font-semibold text-[#0f3d66]"
+                      : "border-[#e2ddd4] bg-white text-[#4a5260] hover:bg-[#f3efe6]"
+                  }`}
+                >
+                  <input
+                    type="checkbox"
+                    checked={active}
+                    onChange={() => toggleBulkProduct(item.name)}
+                    className="h-3.5 w-3.5 shrink-0 accent-[#0f3d66]"
+                  />
+                  <span className="leading-snug">{item.name}</span>
+                </label>
+              );
+            })}
+            {filteredProducts.length === 0 && (
+              <p className="col-span-full py-4 text-center text-xs text-[#696e79]">
+                No products match &ldquo;{productSearch}&rdquo;.
+              </p>
+            )}
+          </div>
         </div>
       </div>
 

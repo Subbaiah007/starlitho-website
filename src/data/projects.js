@@ -22,7 +22,7 @@ export const projects = [
     description:
       "Precision-cut glowing 3D acrylic LED sign board letters crafted for sharp daytime contrast and vibrant night illumination.",
     relatedProductSlug: "3d-acrylic-led-sign-board",
-    relatedService: "3D Acrylic LED Sign Board",
+    relatedService: "3D Acrylic Reverse LED Sign Board",
     specsSummary: "25 mm Cast Acrylic • ACP Backing • 24 V IP65 LED",
     image: "/images/sets/acrylic-board.jpg",
   },
@@ -199,7 +199,7 @@ export const projects = [
     description:
       "Warm-yellow 3D acrylic LED storefront lettering on a matte green ACP fascia paired with an illuminated round projecting lollipop sign.",
     relatedProductSlug: "3d-acrylic-led-sign-board",
-    relatedService: "3D Acrylic LED Sign Board",
+    relatedService: "3D Acrylic Reverse LED Sign Board",
     specsSummary: "3D Acrylic LED Letters • ACP Fascia • Round Flange Sign",
     image: "/images/projects/la-creme-d-3d-acrylic-led-board.jpg",
   },
@@ -210,7 +210,7 @@ export const projects = [
     description:
       "Custom contour-cut storefront board with glowing warm-white 3D acrylic LED lettering and illuminated microphone emblem.",
     relatedProductSlug: "3d-acrylic-led-sign-board",
-    relatedService: "3D Acrylic LED Sign Board",
+    relatedService: "3D Acrylic Reverse LED Sign Board",
     specsSummary: "Custom Contour Backing • Warm-White 3D LED • Illuminated Logo",
     image: "/images/projects/first-frost-3d-acrylic-led-logo.jpg",
   },

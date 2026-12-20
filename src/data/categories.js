@@ -93,7 +93,7 @@ export const businessRequirements = [
     description:
       "Ensure round-the-clock visibility for clinics, diagnostic centres, and pharmacies with backlit medical signage and crisp directory boards.",
     categoryFilter: "glow-backlit-signage",
-    image: "/images/products/medical-pharmacy-sign.jpg",
+    image: "/images/products/medical-pharmacy-cross.jpg",
   },
   {
     id: "corporate-facade-rollout",
